@@ -1,0 +1,7 @@
+body { max-width: 780px; margin: 56px auto; padding: 0 24px; font: 18px/1.65 Georgia, "Times New Roman", serif; color: #222; background: #fff; }
+h1 { font-size: 2em; margin: 0 0 8px; }
+header { border-bottom: 1px solid #ddd; padding-bottom: 16px; }
+h2 { font-size: 1.4em; margin: 1.8em 0 .6em; }
+a { color: #174c87; }
+li { margin: .25em 0; }
+@media (max-width: 600px) { body { margin: 28px auto; font-size: 17px; } }
